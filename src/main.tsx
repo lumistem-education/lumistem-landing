@@ -8,9 +8,14 @@ import './styles/liquid-glass.css';
 
 const rootElement = document.getElementById('root');
 if (rootElement) {
-    ReactDOM.createRoot(rootElement).render(
+    const app = (
         <React.StrictMode>
             <App />
-        </React.StrictMode>,
+        </React.StrictMode>
     );
+    if (rootElement.hasChildNodes()) {
+        ReactDOM.hydrateRoot(rootElement, app);
+    } else {
+        ReactDOM.createRoot(rootElement).render(app);
+    }
 }

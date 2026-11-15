@@ -1,7 +1,7 @@
 import './Hero.css';
 import React from 'react';
 import { LiquidGlassCard } from '../LiquidGlassCard.tsx';
-import { RealBlocklyCanvas } from './RealBlocklyCanvas.tsx';
+import { BlocklyPreview } from './BlocklyPreview.tsx';
 import { ArrowRight, CircuitBoard } from 'lucide-react';
 import { BronzeDrumBackground } from './BronzeDrumBackground.tsx';
 import { SerialMonitor } from './SerialMonitor.tsx';
@@ -85,7 +85,7 @@ export const Hero: React.FC = () => {
                             <div className="studio-preview-grid">
                                 <section className="studio-preview-pane" aria-labelledby="studio-blocks-heading">
                                     <h2 id="studio-blocks-heading" className="studio-pane-heading">Khối lệnh</h2>
-                                    <RealBlocklyCanvas className="studio-blocks-pane" />
+                                    <BlocklyPreview className="studio-blocks-pane" />
                                 </section>
                                 <section className="studio-preview-pane" aria-labelledby="studio-code-heading">
                                     <h2 id="studio-code-heading" className="studio-pane-heading">Mã nguồn C++</h2>
