@@ -57,8 +57,7 @@ export const EcosystemSection: React.FC = () => {
                 </ul>
               </div>
 
-              <div className="pt-5 mt-6 border-t border-gray-100 flex items-center justify-between">
-                <span className="text-xs sm:text-sm text-gray-500 font-medium">demo.blockly.lumistem.org</span>
+              <div className="pt-5 mt-6 border-t border-gray-100 flex items-center justify-end">
                 <a
                   href="https://demo.blockly.lumistem.org"
                   target="_blank"
@@ -101,8 +100,7 @@ export const EcosystemSection: React.FC = () => {
                 </ul>
               </div>
 
-              <div className="pt-5 mt-6 border-t border-gray-100 flex items-center justify-between">
-                <span className="text-xs sm:text-sm text-gray-500 font-medium">kitchen.lumistem.org</span>
+              <div className="pt-5 mt-6 border-t border-gray-100 flex items-center justify-end">
                 <a
                   href="https://demo.maker.lumistem.org"
                   target="_blank"
@@ -185,6 +183,91 @@ export const EcosystemSection: React.FC = () => {
               </div>
             </LiquidGlassCard>
           </div>
+
+          <div className="md:col-span-7" id="lumiai">
+            <LiquidGlassCard className="p-7 sm:p-9 h-full flex flex-col justify-between">
+              <div>
+                <div className="flex items-center justify-between pb-4 mb-4 border-b border-gray-100 text-xs sm:text-sm">
+                  <span className="font-bold text-gray-900 bg-violet-100 text-violet-900 px-3 py-0.5 rounded">
+                    TRỢ LÝ AI
+                  </span>
+                </div>
+
+                <div className="flex items-center gap-2.5 mb-3">
+                  <Sparkles size={24} className="text-gray-900" />
+                  <h4 className="text-2xl sm:text-3xl font-extrabold text-gray-950">
+                    LumiAI
+                  </h4>
+                </div>
+
+                <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-6">
+                  Trợ lý AI trong Blockly Studio, dùng kho tri thức của tổ chức để
+                  trả lời có trích dẫn, gợi ý sửa khối lệnh và hỗ trợ giáo viên
+                  soạn bài giảng, lộ trình học.
+                </p>
+
+                <ul className="ecosystem-feature-list text-sm sm:text-base text-gray-800 font-medium">
+                  <li>Hỏi đáp STEM dựa trên tài liệu của tổ chức, có trích dẫn nguồn</li>
+                  <li>Lập kế hoạch và đề xuất patch workspace Blockly, có backup và hoàn tác</li>
+                  <li>Gợi ý bài giảng và lộ trình học theo mục tiêu giáo viên</li>
+                  <li>Hỗ trợ endpoint OpenAI-compatible và model riêng của người dùng</li>
+                </ul>
+              </div>
+
+              <div className="pt-5 mt-6 border-t border-gray-100 flex items-center justify-end">
+                <a
+                  href="https://demo.blockly.lumistem.org"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="liquid-btn-primary !py-2.5 !px-5 !text-sm !font-bold"
+                >
+                  <span>Dùng thử LumiAI</span>
+                  <ArrowUpRight size={15} />
+                </a>
+              </div>
+            </LiquidGlassCard>
+          </div>
+
+          <div className="md:col-span-5" id="lms">
+            <LiquidGlassCard className="p-7 sm:p-9 h-full flex flex-col justify-between">
+              <div>
+                <div className="flex items-center justify-between pb-4 mb-4 border-b border-gray-100 text-xs sm:text-sm">
+                  <span className="font-bold text-gray-900 bg-emerald-100 text-emerald-900 px-3 py-0.5 rounded">
+                    QUẢN LÝ HỌC TẬP
+                  </span>
+                </div>
+
+                <div className="flex items-center gap-2.5 mb-3">
+                  <GraduationCap size={24} className="text-gray-900" />
+                  <h4 className="text-2xl sm:text-3xl font-extrabold text-gray-950">
+                    <span className="lumi-brand-small">LumiSTEM</span> LMS
+                  </h4>
+                </div>
+
+                <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-6">
+                  Nền tảng quản lý lớp học cho nhà trường và trung tâm: tổ chức lớp,
+                  giao bài, nộp bài, chấm điểm, thảo luận và theo dõi tiến độ học tập.
+                </p>
+
+                <ul className="ecosystem-feature-list text-sm sm:text-base text-gray-800 font-medium">
+                  <li>Phân quyền chủ sở hữu, quản trị, giáo viên, học sinh và phụ huynh</li>
+                  <li>Bài giảng, bài tập coding/tài liệu, nộp bài và chấm điểm</li>
+                  <li>Thảo luận lớp học có kiểm duyệt nội dung</li>
+                  <li>Ứng dụng phụ huynh theo dõi lớp và bài tập của con</li>
+                </ul>
+              </div>
+
+              <div className="pt-5 mt-6 border-t border-gray-100 flex items-center justify-end gap-3">
+                <a
+                  href="mailto:lumistem.education@gmail.com?subject=Tr%E1%BA%A3i%20nghi%E1%BB%87m%20LumiSTEM%20LMS"
+                  className="liquid-btn-primary !py-2.5 !px-5 !text-sm !font-bold"
+                >
+                  <span>Liên hệ trải nghiệm</span>
+                  <ArrowUpRight size={15} />
+                </a>
+              </div>
+            </LiquidGlassCard>
+          </div>
         </div>
       </div>
 
@@ -192,12 +275,12 @@ export const EcosystemSection: React.FC = () => {
         <div className="flex items-center gap-2.5 mb-5">
           <span className="w-3 h-3 rounded-full bg-amber-400 shadow-xs" />
           <h3 className="text-sm sm:text-base font-bold text-gray-900 uppercase tracking-wider">
-            Đang phát triển
+            Định hướng tiếp theo
           </h3>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <LiquidGlassCard className="p-7 flex flex-col justify-between">
+        <div className="grid grid-cols-1 gap-6">
+          <LiquidGlassCard className="p-7 flex flex-col justify-between md:flex-row md:items-center md:gap-8">
             <div>
               <div className="mb-3">
                 <Users size={18} className="text-gray-400" />
@@ -205,46 +288,13 @@ export const EcosystemSection: React.FC = () => {
               <h4 className="text-lg sm:text-xl font-bold text-gray-950 mb-2">
                 <span className="lumi-brand-small">LumiSTEM</span> Community
               </h4>
-              <p className="text-sm text-gray-600 leading-relaxed">
-                Hướng tới một không gian kết nối cộng đồng người học, giáo viên và những người đam mê sáng tạo trong hệ sinh thái <span className="lumi-brand-small font-bold">LumiSTEM</span>.
+              <p className="text-sm text-gray-600 leading-relaxed max-w-2xl">
+                Hướng tới một không gian kết nối cộng đồng người học, giáo viên và
+                những người đam mê sáng tạo trong hệ sinh thái <span className="lumi-brand-small font-bold">LumiSTEM</span>.
               </p>
             </div>
-            <div className="pt-4 mt-4 border-t border-gray-100 text-xs text-gray-500 font-medium">
+            <div className="pt-4 mt-4 border-t border-gray-100 text-xs text-gray-500 font-medium md:mt-0 md:border-t-0 md:border-l md:pt-0 md:pl-8 md:whitespace-nowrap">
               Không gian chia sẻ sáng tạo
-            </div>
-          </LiquidGlassCard>
-
-          <LiquidGlassCard className="p-7 flex flex-col justify-between">
-            <div>
-              <div className="mb-3">
-                <Sparkles size={18} className="text-gray-400" />
-              </div>
-              <h4 className="text-lg sm:text-xl font-bold text-gray-950 mb-2">
-                LumiAI / Trợ Lý AI
-              </h4>
-              <p className="text-sm text-gray-600 leading-relaxed">
-                Nghiên cứu các công cụ trí tuệ nhân tạo hỗ trợ học sinh làm quen với Blockly, khai thác tài liệu kỹ thuật và hỗ trợ thầy cô chuẩn bị nội dung bài học STEM.
-              </p>
-            </div>
-            <div className="pt-4 mt-4 border-t border-gray-100 text-xs text-gray-500 font-medium">
-              Hỗ trợ học tập &amp; tài liệu
-            </div>
-          </LiquidGlassCard>
-
-          <LiquidGlassCard className="p-7 flex flex-col justify-between">
-            <div>
-              <div className="mb-3">
-                <GraduationCap size={18} className="text-gray-400" />
-              </div>
-              <h4 className="text-lg sm:text-xl font-bold text-gray-950 mb-2">
-                <span className="lumi-brand-small">LumiSTEM</span> LMS
-              </h4>
-              <p className="text-sm text-gray-600 leading-relaxed">
-                Hệ thống quản lý học tập trong định hướng mở rộng hệ sinh thái, hướng tới hỗ trợ tổ chức bài học và theo dõi quá trình thực hành tại nhà trường.
-              </p>
-            </div>
-            <div className="pt-4 mt-4 border-t border-gray-100 text-xs text-gray-500 font-medium">
-              Định hướng quản lý lớp học
             </div>
           </LiquidGlassCard>
         </div>

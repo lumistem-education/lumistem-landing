@@ -11,7 +11,7 @@ export const Footer: React.FC = () => {
             LumiSTEM
           </a>
           <p className="text-xs sm:text-sm text-neutral-400 leading-relaxed max-w-sm mt-1">
-            Môi trường lập trình trực quan, công cụ tạo tài nguyên và các bộ kit thực hành phần cứng STEM.
+            Hệ sinh thái học tập STEM Robotics, IoT và AI: lập trình trực quan, trợ lý AI, LMS và các bộ kit thực hành.
           </p>
         </div>
 
@@ -36,8 +36,18 @@ export const Footer: React.FC = () => {
                 LumiSTEM Connector
               </a>
             </li>
+            <li>
+              <a href="#lumiai" className="hover:text-white transition-colors">
+                LumiAI
+              </a>
+            </li>
+            <li>
+              <a href="#lms" className="hover:text-white transition-colors">
+                LumiSTEM LMS
+              </a>
+            </li>
             <li className="text-neutral-400 text-xs pt-1">
-              <span className="font-medium text-neutral-300">Đang phát triển:</span> Community · LumiAI · LMS
+              <span className="font-medium text-neutral-300">Đang phát triển:</span> Community
             </li>
           </ul>
         </div>

@@ -16,9 +16,9 @@ export const CtaSection: React.FC = () => {
                 </h2>
 
                 <p className="text-lg sm:text-2xl text-gray-800 max-w-3xl mx-auto mb-10 leading-relaxed font-normal">
-                    Khám phá không gian lập trình kéo thả trực quan trên trình
-                    duyệt web hoặc tìm hiểu thêm về cách thức chuẩn bị tài
-                    nguyên và nạp code trong tài liệu hướng dẫn.
+                    Khám phá không gian lập trình kéo thả, trải nghiệm trợ lý AI
+                    hoặc tìm hiểu hệ sinh thái học tập LumiSTEM trong tài liệu
+                    hướng dẫn.
                 </p>
 
                 <div className="flex flex-wrap items-center justify-center gap-5">

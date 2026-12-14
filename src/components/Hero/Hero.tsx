@@ -29,9 +29,9 @@ export const Hero: React.FC = () => {
                     <span className="block">
                         Biến ý tưởng thành sản phẩm STEM dễ dàng hơn với LumiSTEM.
                     </span>
-                    <span className="block mt-2 lg:whitespace-nowrap">
-                        Cùng LumiSTEM khám phá công nghệ, rèn luyện tư duy và tự tay
-                        xây dựng những giải pháp thiết thực cho cuộc sống.
+                    <span className="block mt-2">
+                        Cùng LumiSTEM khám phá công nghệ, rèn luyện tư duy với trợ lý AI
+                        và tự tay xây dựng những giải pháp thiết thực cho cuộc sống.
                     </span>
                 </p>
             </div>
