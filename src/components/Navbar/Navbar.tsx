@@ -64,7 +64,7 @@ export const Navbar: React.FC = () => {
         {/* Right Action Buttons */}
         <div className="hidden xl:flex justify-self-end items-center whitespace-nowrap">
           <a
-            href="https://demo.blockly.lumistem.org"
+            href="https://blockly.lumistem.org"
             target="_blank"
             rel="noreferrer"
             className="liquid-btn-primary !py-2.5 !px-4.5 !text-lg !font-bold"
@@ -103,7 +103,7 @@ export const Navbar: React.FC = () => {
           ))}
           <div className="pt-4 border-t border-gray-100 flex flex-col gap-2.5">
             <a
-              href="https://demo.blockly.lumistem.org"
+              href="https://blockly.lumistem.org"
               target="_blank"
               rel="noreferrer"
               className="liquid-btn-primary w-full justify-center !py-3 !text-sm !font-bold"

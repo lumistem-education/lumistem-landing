@@ -22,28 +22,38 @@ export const Footer: React.FC = () => {
           </h4>
           <ul className="space-y-1.5 text-xs sm:text-sm text-neutral-400">
             <li>
-              <a href="https://demo.blockly.lumistem.org" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">
+              <a href="https://blockly.lumistem.org" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">
                 LumiSTEM Blockly Studio
               </a>
             </li>
             <li>
-              <a href="https://demo.maker.lumistem.org" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">
+              <a href="https://kitchen.lumistem.org" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">
                 LumiSTEM Kitchen
+              </a>
+            </li>
+            <li>
+              <a href="https://auth.lumistem.org" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">
+                LumiSTEM Auth
+              </a>
+            </li>
+            <li>
+              <a href="https://lumiai.lumistem.org" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">
+                LumiAI
+              </a>
+            </li>
+            <li>
+              <a href="https://lms.lumistem.org" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">
+                LumiSTEM LMS
+              </a>
+            </li>
+            <li>
+              <a href="https://admin.lumistem.org" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">
+                LumiSTEM Admin
               </a>
             </li>
             <li>
               <a href="https://github.com/lumistem-education/lumistem-connector/releases" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">
                 LumiSTEM Connector
-              </a>
-            </li>
-            <li>
-              <a href="#lumiai" className="hover:text-white transition-colors">
-                LumiAI
-              </a>
-            </li>
-            <li>
-              <a href="#lms" className="hover:text-white transition-colors">
-                LumiSTEM LMS
               </a>
             </li>
             <li className="text-neutral-400 text-xs pt-1">

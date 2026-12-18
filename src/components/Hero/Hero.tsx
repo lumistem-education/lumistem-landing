@@ -39,7 +39,7 @@ export const Hero: React.FC = () => {
             {/* Action Buttons - Prominent & Substantial */}
             <div className="flex flex-wrap items-center justify-center gap-5 mb-16">
                 <a
-                    href="https://demo.blockly.lumistem.org"
+                    href="https://blockly.lumistem.org"
                     target="_blank"
                     rel="noreferrer"
                     className="liquid-btn-primary !py-4 !px-9 !text-base sm:!text-lg !font-bold rounded-xl shadow-lg"
@@ -69,7 +69,7 @@ export const Hero: React.FC = () => {
                                 <span className="window-dot dot-green" />
                             </div>
                             <a
-                                href="https://demo.blockly.lumistem.org"
+                                href="https://blockly.lumistem.org"
                                 target="_blank"
                                 rel="noreferrer"
                                 className="studio-preview-link"

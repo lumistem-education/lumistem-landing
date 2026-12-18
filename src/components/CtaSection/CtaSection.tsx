@@ -23,7 +23,7 @@ export const CtaSection: React.FC = () => {
 
                 <div className="flex flex-wrap items-center justify-center gap-5">
                     <a
-                        href="https://demo.blockly.lumistem.org"
+                        href="https://blockly.lumistem.org"
                         target="_blank"
                         rel="noreferrer"
                         className="liquid-btn-primary !py-4 !px-9 !text-base sm:!text-lg !font-bold rounded-xl shadow-lg"

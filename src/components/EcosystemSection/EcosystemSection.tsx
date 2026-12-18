@@ -59,7 +59,7 @@ export const EcosystemSection: React.FC = () => {
 
               <div className="pt-5 mt-6 border-t border-gray-100 flex items-center justify-end">
                 <a
-                  href="https://demo.blockly.lumistem.org"
+                  href="https://blockly.lumistem.org"
                   target="_blank"
                   rel="noreferrer"
                   className="liquid-btn-primary !py-2.5 !px-5 !text-sm !font-bold"
@@ -102,7 +102,7 @@ export const EcosystemSection: React.FC = () => {
 
               <div className="pt-5 mt-6 border-t border-gray-100 flex items-center justify-end">
                 <a
-                  href="https://demo.maker.lumistem.org"
+                  href="https://kitchen.lumistem.org"
                   target="_blank"
                   rel="noreferrer"
                   className="liquid-btn-primary !py-2.5 !px-5 !text-sm !font-bold"
@@ -216,7 +216,7 @@ export const EcosystemSection: React.FC = () => {
 
               <div className="pt-5 mt-6 border-t border-gray-100 flex items-center justify-end">
                 <a
-                  href="https://demo.blockly.lumistem.org"
+                  href="https://lumiai.lumistem.org"
                   target="_blank"
                   rel="noreferrer"
                   className="liquid-btn-primary !py-2.5 !px-5 !text-sm !font-bold"
@@ -259,10 +259,12 @@ export const EcosystemSection: React.FC = () => {
 
               <div className="pt-5 mt-6 border-t border-gray-100 flex items-center justify-end gap-3">
                 <a
-                  href="mailto:lumistem.education@gmail.com?subject=Tr%E1%BA%A3i%20nghi%E1%BB%87m%20LumiSTEM%20LMS"
+                  href="https://lms.lumistem.org"
+                  target="_blank"
+                  rel="noreferrer"
                   className="liquid-btn-primary !py-2.5 !px-5 !text-sm !font-bold"
                 >
-                  <span>Liên hệ trải nghiệm</span>
+                  <span>Mở LumiSTEM LMS</span>
                   <ArrowUpRight size={15} />
                 </a>
               </div>
